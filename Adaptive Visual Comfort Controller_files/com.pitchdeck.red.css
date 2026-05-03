@@ -1,0 +1,1329 @@
+.th-light {
+    --th-slide-primary: 255, 255, 255;
+    --th-slide-contrast: 19, 21, 35;
+    --th-slide-secondary: 76, 76, 79;
+    --th-slide-tertiary: 152, 153, 162;
+    --th-slide-alternate-primary: 242, 242, 242;
+    --th-section-color1: 244, 67, 54;
+    --th-section-color2: 255, 115, 62;
+    --th-section-color3: 244, 178, 38;
+    --th-section-color4: 255, 205, 111;
+    --th-section-color5: 94, 186, 184;
+    --th-section-color6: 25, 106, 129;
+}
+
+.th-light .th-sections-dark-tint .th-section1 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section2 {
+    --th-section-primary: 37, 39, 52;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section3 {
+    --th-section-primary: 48, 50, 63;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section4 {
+    --th-section-primary: 59, 61, 73;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section5 {
+    --th-section-primary: 69, 71, 83;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section6 {
+    --th-section-primary: 81, 83, 95;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section7 {
+    --th-section-primary: 92, 93, 105;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section8 {
+    --th-section-primary: 104, 105, 116;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section9 {
+    --th-section-primary: 115, 116, 126;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section10 {
+    --th-section-primary: 126, 127, 137;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section11 {
+    --th-section-primary: 135, 136, 145;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark-tint .th-section12 {
+    --th-section-primary: 146, 148, 157;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-dark1 .th-section1,
+.th-light .th-sections-dark1 .th-section2,
+.th-light .th-sections-dark1 .th-section3,
+.th-light .th-sections-dark1 .th-section4,
+.th-light .th-sections-dark1 .th-section5,
+.th-light .th-sections-dark1 .th-section6,
+.th-light .th-sections-dark1 .th-section7,
+.th-light .th-sections-dark1 .th-section8,
+.th-light .th-sections-dark1 .th-section9,
+.th-light .th-sections-dark1 .th-section10,
+.th-light .th-sections-dark1 .th-section11,
+.th-light .th-sections-dark1 .th-section12 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme-multiple .th-section1 {
+    --th-section-primary: 244, 67, 54;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme-multiple .th-section2 {
+    --th-section-primary: 255, 115, 62;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme-multiple .th-section3 {
+    --th-section-primary: 244, 178, 38;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section4 {
+    --th-section-primary: 255, 205, 111;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section5 {
+    --th-section-primary: 94, 186, 184;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme-multiple .th-section6 {
+    --th-section-primary: 25, 106, 129;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme-multiple .th-section7 {
+    --th-section-primary: 234, 28, 13;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section8 {
+    --th-section-primary: 255, 78, 11;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section9 {
+    --th-section-primary: 220, 153, 11;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section10 {
+    --th-section-primary: 255, 187, 60;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section11 {
+    --th-section-primary: 69, 160, 158;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme-multiple .th-section12 {
+    --th-section-primary: 17, 71, 86;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme1 .th-section1,
+.th-light .th-sections-theme1 .th-section2,
+.th-light .th-sections-theme1 .th-section3,
+.th-light .th-sections-theme1 .th-section4,
+.th-light .th-sections-theme1 .th-section5,
+.th-light .th-sections-theme1 .th-section6,
+.th-light .th-sections-theme1 .th-section7,
+.th-light .th-sections-theme1 .th-section8,
+.th-light .th-sections-theme1 .th-section9,
+.th-light .th-sections-theme1 .th-section10,
+.th-light .th-sections-theme1 .th-section11,
+.th-light .th-sections-theme1 .th-section12 {
+    --th-section-primary: 244, 67, 54;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme2 .th-section1,
+.th-light .th-sections-theme2 .th-section2,
+.th-light .th-sections-theme2 .th-section3,
+.th-light .th-sections-theme2 .th-section4,
+.th-light .th-sections-theme2 .th-section5,
+.th-light .th-sections-theme2 .th-section6,
+.th-light .th-sections-theme2 .th-section7,
+.th-light .th-sections-theme2 .th-section8,
+.th-light .th-sections-theme2 .th-section9,
+.th-light .th-sections-theme2 .th-section10,
+.th-light .th-sections-theme2 .th-section11,
+.th-light .th-sections-theme2 .th-section12 {
+    --th-section-primary: 255, 115, 62;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme3 .th-section1,
+.th-light .th-sections-theme3 .th-section2,
+.th-light .th-sections-theme3 .th-section3,
+.th-light .th-sections-theme3 .th-section4,
+.th-light .th-sections-theme3 .th-section5,
+.th-light .th-sections-theme3 .th-section6,
+.th-light .th-sections-theme3 .th-section7,
+.th-light .th-sections-theme3 .th-section8,
+.th-light .th-sections-theme3 .th-section9,
+.th-light .th-sections-theme3 .th-section10,
+.th-light .th-sections-theme3 .th-section11,
+.th-light .th-sections-theme3 .th-section12 {
+    --th-section-primary: 244, 178, 38;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme4 .th-section1,
+.th-light .th-sections-theme4 .th-section2,
+.th-light .th-sections-theme4 .th-section3,
+.th-light .th-sections-theme4 .th-section4,
+.th-light .th-sections-theme4 .th-section5,
+.th-light .th-sections-theme4 .th-section6,
+.th-light .th-sections-theme4 .th-section7,
+.th-light .th-sections-theme4 .th-section8,
+.th-light .th-sections-theme4 .th-section9,
+.th-light .th-sections-theme4 .th-section10,
+.th-light .th-sections-theme4 .th-section11,
+.th-light .th-sections-theme4 .th-section12 {
+    --th-section-primary: 255, 205, 111;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-light .th-sections-theme5 .th-section1,
+.th-light .th-sections-theme5 .th-section2,
+.th-light .th-sections-theme5 .th-section3,
+.th-light .th-sections-theme5 .th-section4,
+.th-light .th-sections-theme5 .th-section5,
+.th-light .th-sections-theme5 .th-section6,
+.th-light .th-sections-theme5 .th-section7,
+.th-light .th-sections-theme5 .th-section8,
+.th-light .th-sections-theme5 .th-section9,
+.th-light .th-sections-theme5 .th-section10,
+.th-light .th-sections-theme5 .th-section11,
+.th-light .th-sections-theme5 .th-section12 {
+    --th-section-primary: 94, 186, 184;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-light .th-sections-theme6 .th-section1,
+.th-light .th-sections-theme6 .th-section2,
+.th-light .th-sections-theme6 .th-section3,
+.th-light .th-sections-theme6 .th-section4,
+.th-light .th-sections-theme6 .th-section5,
+.th-light .th-sections-theme6 .th-section6,
+.th-light .th-sections-theme6 .th-section7,
+.th-light .th-sections-theme6 .th-section8,
+.th-light .th-sections-theme6 .th-section9,
+.th-light .th-sections-theme6 .th-section10,
+.th-light .th-sections-theme6 .th-section11,
+.th-light .th-sections-theme6 .th-section12 {
+    --th-section-primary: 25, 106, 129;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark {
+    --th-slide-primary: 19, 21, 35;
+    --th-slide-contrast: 255, 255, 255;
+    --th-slide-secondary: 193, 194, 203;
+    --th-slide-tertiary: 103, 105, 121;
+    --th-slide-alternate-primary: 30, 32, 43;
+    --th-section-color1: 244, 67, 54;
+    --th-section-color2: 255, 115, 62;
+    --th-section-color3: 244, 178, 38;
+    --th-section-color4: 255, 205, 111;
+    --th-section-color5: 94, 186, 184;
+    --th-section-color6: 25, 106, 129;
+}
+
+.th-dark .th-sections-light-tint .th-section1 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section2 {
+    --th-section-primary: 236, 236, 236;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section3 {
+    --th-section-primary: 223, 224, 227;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section4 {
+    --th-section-primary: 211, 212, 216;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section5 {
+    --th-section-primary: 198, 199, 205;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section6 {
+    --th-section-primary: 186, 187, 194;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-light-tint .th-section7 {
+    --th-section-primary: 174, 175, 183;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light-tint .th-section8 {
+    --th-section-primary: 161, 162, 172;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light-tint .th-section9 {
+    --th-section-primary: 148, 149, 161;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light-tint .th-section10 {
+    --th-section-primary: 134, 136, 149;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light-tint .th-section11 {
+    --th-section-primary: 123, 125, 138;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light-tint .th-section12 {
+    --th-section-primary: 109, 111, 127;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-light1 .th-section1,
+.th-dark .th-sections-light1 .th-section2,
+.th-dark .th-sections-light1 .th-section3,
+.th-dark .th-sections-light1 .th-section4,
+.th-dark .th-sections-light1 .th-section5,
+.th-dark .th-sections-light1 .th-section6,
+.th-dark .th-sections-light1 .th-section7,
+.th-dark .th-sections-light1 .th-section8,
+.th-dark .th-sections-light1 .th-section9,
+.th-dark .th-sections-light1 .th-section10,
+.th-dark .th-sections-light1 .th-section11,
+.th-dark .th-sections-light1 .th-section12 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section1 {
+    --th-section-primary: 244, 67, 54;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme-multiple .th-section2 {
+    --th-section-primary: 255, 115, 62;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme-multiple .th-section3 {
+    --th-section-primary: 244, 178, 38;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section4 {
+    --th-section-primary: 255, 205, 111;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section5 {
+    --th-section-primary: 94, 186, 184;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme-multiple .th-section6 {
+    --th-section-primary: 25, 106, 129;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme-multiple .th-section7 {
+    --th-section-primary: 234, 28, 13;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section8 {
+    --th-section-primary: 255, 78, 11;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section9 {
+    --th-section-primary: 220, 153, 11;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section10 {
+    --th-section-primary: 255, 187, 60;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section11 {
+    --th-section-primary: 69, 160, 158;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme-multiple .th-section12 {
+    --th-section-primary: 17, 71, 86;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme1 .th-section1,
+.th-dark .th-sections-theme1 .th-section2,
+.th-dark .th-sections-theme1 .th-section3,
+.th-dark .th-sections-theme1 .th-section4,
+.th-dark .th-sections-theme1 .th-section5,
+.th-dark .th-sections-theme1 .th-section6,
+.th-dark .th-sections-theme1 .th-section7,
+.th-dark .th-sections-theme1 .th-section8,
+.th-dark .th-sections-theme1 .th-section9,
+.th-dark .th-sections-theme1 .th-section10,
+.th-dark .th-sections-theme1 .th-section11,
+.th-dark .th-sections-theme1 .th-section12 {
+    --th-section-primary: 244, 67, 54;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme2 .th-section1,
+.th-dark .th-sections-theme2 .th-section2,
+.th-dark .th-sections-theme2 .th-section3,
+.th-dark .th-sections-theme2 .th-section4,
+.th-dark .th-sections-theme2 .th-section5,
+.th-dark .th-sections-theme2 .th-section6,
+.th-dark .th-sections-theme2 .th-section7,
+.th-dark .th-sections-theme2 .th-section8,
+.th-dark .th-sections-theme2 .th-section9,
+.th-dark .th-sections-theme2 .th-section10,
+.th-dark .th-sections-theme2 .th-section11,
+.th-dark .th-sections-theme2 .th-section12 {
+    --th-section-primary: 255, 115, 62;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme3 .th-section1,
+.th-dark .th-sections-theme3 .th-section2,
+.th-dark .th-sections-theme3 .th-section3,
+.th-dark .th-sections-theme3 .th-section4,
+.th-dark .th-sections-theme3 .th-section5,
+.th-dark .th-sections-theme3 .th-section6,
+.th-dark .th-sections-theme3 .th-section7,
+.th-dark .th-sections-theme3 .th-section8,
+.th-dark .th-sections-theme3 .th-section9,
+.th-dark .th-sections-theme3 .th-section10,
+.th-dark .th-sections-theme3 .th-section11,
+.th-dark .th-sections-theme3 .th-section12 {
+    --th-section-primary: 244, 178, 38;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme4 .th-section1,
+.th-dark .th-sections-theme4 .th-section2,
+.th-dark .th-sections-theme4 .th-section3,
+.th-dark .th-sections-theme4 .th-section4,
+.th-dark .th-sections-theme4 .th-section5,
+.th-dark .th-sections-theme4 .th-section6,
+.th-dark .th-sections-theme4 .th-section7,
+.th-dark .th-sections-theme4 .th-section8,
+.th-dark .th-sections-theme4 .th-section9,
+.th-dark .th-sections-theme4 .th-section10,
+.th-dark .th-sections-theme4 .th-section11,
+.th-dark .th-sections-theme4 .th-section12 {
+    --th-section-primary: 255, 205, 111;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-dark .th-sections-theme5 .th-section1,
+.th-dark .th-sections-theme5 .th-section2,
+.th-dark .th-sections-theme5 .th-section3,
+.th-dark .th-sections-theme5 .th-section4,
+.th-dark .th-sections-theme5 .th-section5,
+.th-dark .th-sections-theme5 .th-section6,
+.th-dark .th-sections-theme5 .th-section7,
+.th-dark .th-sections-theme5 .th-section8,
+.th-dark .th-sections-theme5 .th-section9,
+.th-dark .th-sections-theme5 .th-section10,
+.th-dark .th-sections-theme5 .th-section11,
+.th-dark .th-sections-theme5 .th-section12 {
+    --th-section-primary: 94, 186, 184;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-dark .th-sections-theme6 .th-section1,
+.th-dark .th-sections-theme6 .th-section2,
+.th-dark .th-sections-theme6 .th-section3,
+.th-dark .th-sections-theme6 .th-section4,
+.th-dark .th-sections-theme6 .th-section5,
+.th-dark .th-sections-theme6 .th-section6,
+.th-dark .th-sections-theme6 .th-section7,
+.th-dark .th-sections-theme6 .th-section8,
+.th-dark .th-sections-theme6 .th-section9,
+.th-dark .th-sections-theme6 .th-section10,
+.th-dark .th-sections-theme6 .th-section11,
+.th-dark .th-sections-theme6 .th-section12 {
+    --th-section-primary: 25, 106, 129;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 {
+    --th-slide-primary: 244, 67, 54;
+    --th-slide-contrast: 255, 255, 255;
+    --th-slide-secondary: 193, 194, 203;
+    --th-slide-tertiary: 103, 105, 121;
+    --th-slide-alternate-primary: 224, 47, 34;
+    --th-section-color1: 255, 255, 255;
+    --th-section-color2: 236, 236, 236;
+    --th-section-color3: 223, 224, 227;
+    --th-section-color4: 211, 212, 216;
+    --th-section-color5: 198, 199, 205;
+    --th-section-color6: 186, 187, 194;
+}
+
+.th-color1 .th-sections-light-tint .th-section1 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section2 {
+    --th-section-primary: 236, 236, 236;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section3 {
+    --th-section-primary: 223, 224, 227;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section4 {
+    --th-section-primary: 211, 212, 216;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section5 {
+    --th-section-primary: 198, 199, 205;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section6 {
+    --th-section-primary: 186, 187, 194;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color1 .th-sections-light-tint .th-section7 {
+    --th-section-primary: 174, 175, 183;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light-tint .th-section8 {
+    --th-section-primary: 161, 162, 172;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light-tint .th-section9 {
+    --th-section-primary: 148, 149, 161;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light-tint .th-section10 {
+    --th-section-primary: 134, 136, 149;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light-tint .th-section11 {
+    --th-section-primary: 123, 125, 138;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light-tint .th-section12 {
+    --th-section-primary: 109, 111, 127;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color1 .th-sections-light1 .th-section1,
+.th-color1 .th-sections-light1 .th-section2,
+.th-color1 .th-sections-light1 .th-section3,
+.th-color1 .th-sections-light1 .th-section4,
+.th-color1 .th-sections-light1 .th-section5,
+.th-color1 .th-sections-light1 .th-section6,
+.th-color1 .th-sections-light1 .th-section7,
+.th-color1 .th-sections-light1 .th-section8,
+.th-color1 .th-sections-light1 .th-section9,
+.th-color1 .th-sections-light1 .th-section10,
+.th-color1 .th-sections-light1 .th-section11,
+.th-color1 .th-sections-light1 .th-section12 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 {
+    --th-slide-primary: 255, 115, 62;
+    --th-slide-contrast: 255, 255, 255;
+    --th-slide-secondary: 193, 194, 203;
+    --th-slide-tertiary: 103, 105, 121;
+    --th-slide-alternate-primary: 235, 95, 42;
+    --th-section-color1: 255, 255, 255;
+    --th-section-color2: 236, 236, 236;
+    --th-section-color3: 223, 224, 227;
+    --th-section-color4: 211, 212, 216;
+    --th-section-color5: 198, 199, 205;
+    --th-section-color6: 186, 187, 194;
+}
+
+.th-color2 .th-sections-light-tint .th-section1 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section2 {
+    --th-section-primary: 236, 236, 236;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section3 {
+    --th-section-primary: 223, 224, 227;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section4 {
+    --th-section-primary: 211, 212, 216;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section5 {
+    --th-section-primary: 198, 199, 205;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section6 {
+    --th-section-primary: 186, 187, 194;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color2 .th-sections-light-tint .th-section7 {
+    --th-section-primary: 174, 175, 183;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light-tint .th-section8 {
+    --th-section-primary: 161, 162, 172;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light-tint .th-section9 {
+    --th-section-primary: 148, 149, 161;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light-tint .th-section10 {
+    --th-section-primary: 134, 136, 149;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light-tint .th-section11 {
+    --th-section-primary: 123, 125, 138;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light-tint .th-section12 {
+    --th-section-primary: 109, 111, 127;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color2 .th-sections-light1 .th-section1,
+.th-color2 .th-sections-light1 .th-section2,
+.th-color2 .th-sections-light1 .th-section3,
+.th-color2 .th-sections-light1 .th-section4,
+.th-color2 .th-sections-light1 .th-section5,
+.th-color2 .th-sections-light1 .th-section6,
+.th-color2 .th-sections-light1 .th-section7,
+.th-color2 .th-sections-light1 .th-section8,
+.th-color2 .th-sections-light1 .th-section9,
+.th-color2 .th-sections-light1 .th-section10,
+.th-color2 .th-sections-light1 .th-section11,
+.th-color2 .th-sections-light1 .th-section12 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color3 {
+    --th-slide-primary: 244, 178, 38;
+    --th-slide-contrast: 19, 21, 35;
+    --th-slide-secondary: 76, 76, 79;
+    --th-slide-tertiary: 152, 153, 162;
+    --th-slide-alternate-primary: 224, 158, 18;
+    --th-section-color1: 25, 27, 41;
+    --th-section-color2: 37, 39, 52;
+    --th-section-color3: 48, 50, 63;
+    --th-section-color4: 59, 61, 73;
+    --th-section-color5: 69, 71, 83;
+    --th-section-color6: 81, 83, 95;
+}
+
+.th-color3 .th-sections-dark-tint .th-section1 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section2 {
+    --th-section-primary: 37, 39, 52;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section3 {
+    --th-section-primary: 48, 50, 63;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section4 {
+    --th-section-primary: 59, 61, 73;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section5 {
+    --th-section-primary: 69, 71, 83;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section6 {
+    --th-section-primary: 81, 83, 95;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section7 {
+    --th-section-primary: 92, 93, 105;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section8 {
+    --th-section-primary: 104, 105, 116;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section9 {
+    --th-section-primary: 115, 116, 126;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section10 {
+    --th-section-primary: 126, 127, 137;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section11 {
+    --th-section-primary: 135, 136, 145;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark-tint .th-section12 {
+    --th-section-primary: 146, 148, 157;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color3 .th-sections-dark1 .th-section1,
+.th-color3 .th-sections-dark1 .th-section2,
+.th-color3 .th-sections-dark1 .th-section3,
+.th-color3 .th-sections-dark1 .th-section4,
+.th-color3 .th-sections-dark1 .th-section5,
+.th-color3 .th-sections-dark1 .th-section6,
+.th-color3 .th-sections-dark1 .th-section7,
+.th-color3 .th-sections-dark1 .th-section8,
+.th-color3 .th-sections-dark1 .th-section9,
+.th-color3 .th-sections-dark1 .th-section10,
+.th-color3 .th-sections-dark1 .th-section11,
+.th-color3 .th-sections-dark1 .th-section12 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 {
+    --th-slide-primary: 255, 205, 111;
+    --th-slide-contrast: 19, 21, 35;
+    --th-slide-secondary: 76, 76, 79;
+    --th-slide-tertiary: 152, 153, 162;
+    --th-slide-alternate-primary: 235, 185, 91;
+    --th-section-color1: 25, 27, 41;
+    --th-section-color2: 37, 39, 52;
+    --th-section-color3: 48, 50, 63;
+    --th-section-color4: 59, 61, 73;
+    --th-section-color5: 69, 71, 83;
+    --th-section-color6: 81, 83, 95;
+}
+
+.th-color4 .th-sections-dark-tint .th-section1 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section2 {
+    --th-section-primary: 37, 39, 52;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section3 {
+    --th-section-primary: 48, 50, 63;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section4 {
+    --th-section-primary: 59, 61, 73;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section5 {
+    --th-section-primary: 69, 71, 83;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section6 {
+    --th-section-primary: 81, 83, 95;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section7 {
+    --th-section-primary: 92, 93, 105;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section8 {
+    --th-section-primary: 104, 105, 116;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section9 {
+    --th-section-primary: 115, 116, 126;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section10 {
+    --th-section-primary: 126, 127, 137;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section11 {
+    --th-section-primary: 135, 136, 145;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark-tint .th-section12 {
+    --th-section-primary: 146, 148, 157;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color4 .th-sections-dark1 .th-section1,
+.th-color4 .th-sections-dark1 .th-section2,
+.th-color4 .th-sections-dark1 .th-section3,
+.th-color4 .th-sections-dark1 .th-section4,
+.th-color4 .th-sections-dark1 .th-section5,
+.th-color4 .th-sections-dark1 .th-section6,
+.th-color4 .th-sections-dark1 .th-section7,
+.th-color4 .th-sections-dark1 .th-section8,
+.th-color4 .th-sections-dark1 .th-section9,
+.th-color4 .th-sections-dark1 .th-section10,
+.th-color4 .th-sections-dark1 .th-section11,
+.th-color4 .th-sections-dark1 .th-section12 {
+    --th-section-primary: 25, 27, 41;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 {
+    --th-slide-primary: 94, 186, 184;
+    --th-slide-contrast: 255, 255, 255;
+    --th-slide-secondary: 193, 194, 203;
+    --th-slide-tertiary: 103, 105, 121;
+    --th-slide-alternate-primary: 74, 166, 164;
+    --th-section-color1: 255, 255, 255;
+    --th-section-color2: 236, 236, 236;
+    --th-section-color3: 223, 224, 227;
+    --th-section-color4: 211, 212, 216;
+    --th-section-color5: 198, 199, 205;
+    --th-section-color6: 186, 187, 194;
+}
+
+.th-color5 .th-sections-light-tint .th-section1 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section2 {
+    --th-section-primary: 236, 236, 236;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section3 {
+    --th-section-primary: 223, 224, 227;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section4 {
+    --th-section-primary: 211, 212, 216;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section5 {
+    --th-section-primary: 198, 199, 205;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section6 {
+    --th-section-primary: 186, 187, 194;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color5 .th-sections-light-tint .th-section7 {
+    --th-section-primary: 174, 175, 183;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light-tint .th-section8 {
+    --th-section-primary: 161, 162, 172;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light-tint .th-section9 {
+    --th-section-primary: 148, 149, 161;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light-tint .th-section10 {
+    --th-section-primary: 134, 136, 149;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light-tint .th-section11 {
+    --th-section-primary: 123, 125, 138;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light-tint .th-section12 {
+    --th-section-primary: 109, 111, 127;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color5 .th-sections-light1 .th-section1,
+.th-color5 .th-sections-light1 .th-section2,
+.th-color5 .th-sections-light1 .th-section3,
+.th-color5 .th-sections-light1 .th-section4,
+.th-color5 .th-sections-light1 .th-section5,
+.th-color5 .th-sections-light1 .th-section6,
+.th-color5 .th-sections-light1 .th-section7,
+.th-color5 .th-sections-light1 .th-section8,
+.th-color5 .th-sections-light1 .th-section9,
+.th-color5 .th-sections-light1 .th-section10,
+.th-color5 .th-sections-light1 .th-section11,
+.th-color5 .th-sections-light1 .th-section12 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 {
+    --th-slide-primary: 25, 106, 129;
+    --th-slide-contrast: 255, 255, 255;
+    --th-slide-secondary: 193, 194, 203;
+    --th-slide-tertiary: 103, 105, 121;
+    --th-slide-alternate-primary: 5, 86, 109;
+    --th-section-color1: 255, 255, 255;
+    --th-section-color2: 236, 236, 236;
+    --th-section-color3: 223, 224, 227;
+    --th-section-color4: 211, 212, 216;
+    --th-section-color5: 198, 199, 205;
+    --th-section-color6: 186, 187, 194;
+}
+
+.th-color6 .th-sections-light-tint .th-section1 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section2 {
+    --th-section-primary: 236, 236, 236;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section3 {
+    --th-section-primary: 223, 224, 227;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section4 {
+    --th-section-primary: 211, 212, 216;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section5 {
+    --th-section-primary: 198, 199, 205;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section6 {
+    --th-section-primary: 186, 187, 194;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+.th-color6 .th-sections-light-tint .th-section7 {
+    --th-section-primary: 174, 175, 183;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light-tint .th-section8 {
+    --th-section-primary: 161, 162, 172;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light-tint .th-section9 {
+    --th-section-primary: 148, 149, 161;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light-tint .th-section10 {
+    --th-section-primary: 134, 136, 149;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light-tint .th-section11 {
+    --th-section-primary: 123, 125, 138;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light-tint .th-section12 {
+    --th-section-primary: 109, 111, 127;
+    --th-section-contrast: 255, 255, 255;
+    --th-section-secondary: 193, 194, 203;
+    --th-section-tertiary: 103, 105, 121;
+}
+
+.th-color6 .th-sections-light1 .th-section1,
+.th-color6 .th-sections-light1 .th-section2,
+.th-color6 .th-sections-light1 .th-section3,
+.th-color6 .th-sections-light1 .th-section4,
+.th-color6 .th-sections-light1 .th-section5,
+.th-color6 .th-sections-light1 .th-section6,
+.th-color6 .th-sections-light1 .th-section7,
+.th-color6 .th-sections-light1 .th-section8,
+.th-color6 .th-sections-light1 .th-section9,
+.th-color6 .th-sections-light1 .th-section10,
+.th-color6 .th-sections-light1 .th-section11,
+.th-color6 .th-sections-light1 .th-section12 {
+    --th-section-primary: 255, 255, 255;
+    --th-section-contrast: 19, 21, 35;
+    --th-section-secondary: 76, 76, 79;
+    --th-section-tertiary: 152, 153, 162;
+}
+
+/* Common Slide Blocks start*/
+.th-slide-element {
+    --th-slide-color1: 244, 67, 54;
+    --th-slide-color2: 255, 115, 62;
+    --th-slide-color3: 244, 178, 38;
+    --th-slide-color4: 255, 205, 111;
+    --th-slide-color5: 94, 186, 184;
+    --th-slide-color6: 25, 106, 129;
+    --th-slide-color7: 234, 28, 13;
+    --th-slide-color8: 255, 78, 11;
+    --th-slide-color9: 220, 153, 11;
+    --th-slide-color10: 255, 187, 60;
+    --th-slide-color11: 69, 160, 158;
+    --th-slide-color12: 17, 71, 86;
+}
+
+/* Common Slide Blocks end*/

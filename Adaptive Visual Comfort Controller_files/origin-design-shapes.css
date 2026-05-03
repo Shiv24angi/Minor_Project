@@ -1,0 +1,283 @@
+/* ========================================
+   DESIGN ELEMENTS
+   ======================================== */
+
+.cs-origin-designelement1-shape-a {
+  position: var(--dt-position-absolute);
+  width: 8%;
+  height: 14%;
+  left: 0;
+  top: 0;
+  z-index: var(--dt-z-1);
+  background-color: rgb(var(--th-slide-color1));
+  clip-path: polygon(100% 0, 0 0, 0 100%);
+}
+
+.cs-origin-cover-title-shape-a {
+  position: var(--dt-position-absolute);
+  width: 745px;
+  height: 1080px;
+  right: 0px;
+  top: 0px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 60% 100%);
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-slide-color1), 1);
+}
+
+.cs-origin-cover-title-shape-b {
+  position: var(--dt-position-absolute);
+  width: 745px;
+  height: 1080px;
+  right: 0px;
+  top: 0px;
+  clip-path: polygon(100% 10%, 0% 100%, 100% 100%);
+  background-color: rgba(var(--th-slide-tertiary), 0.2);
+  z-index: var(--dt-z-0);
+}
+
+.cs-origin-cover-shape-c {
+  position: var(--dt-position-absolute);
+  width: 367.33px;
+  height: 380.33px;
+  left: 992.99px;
+  top: 705.67px;
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.cs-origin-cta-shape-a {
+  position: var(--dt-position-absolute);
+  width: 740.89px;
+  height: 537.67px;
+  left: 219px;
+  top: -161px;
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.cs-origin-cta-shape-b {
+  position: var(--dt-position-absolute);
+  width: 554.17px;
+  height: 938.11px;
+  left: 405.72px;
+  top: 221.93px;
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.cs-origin-cta-shape-c {
+  position: var(--dt-position-absolute);
+  width: 551.17px;
+  height: 557.16px;
+  left: 405.72px;
+  top: 904.84px;
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.cs-origin-title-shape-a {
+  position: var(--dt-position-absolute);
+  width: 669.5px;
+  height: 784.32px;
+  left: 1251.8px;
+  top: var(--dt-position-0);
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.cs-origin-title-shape-b {
+  position: var(--dt-position-absolute);
+  width: 744.04px;
+  height: 752.14px;
+  left: 1175.96px;
+  top: 327.86px;
+  z-index: var(--dt-z-1);
+  background-color: rgba(var(--th-section-primary), 1);
+}
+
+.bg-shapes-slide-container {
+  z-index: var(--dt-z-4);
+}
+
+/* ================================
+   origin Shapes Animation
+   ================================ */
+/* CTA shapes - bottom to top mask reveal */
+.widgetView .mood:not([notransition]) [class*="cs-origin-cta-shape"] {
+  clip-path: inset(100% 0 0 0);
+  animation: cs-origin-mask-reveal-bottom-top 1.2s cubic-bezier(0.4, 0, 0.2, 1)
+    both;
+  will-change: clip-path;
+}
+
+/* Cover shapes - bottom to top mask reveal */
+.widgetView .mood:not([notransition]) [class*="cs-origin-cover-shape"] {
+  clip-path: inset(100% 0 0 0);
+  animation: cs-origin-mask-reveal-bottom-top 1.2s cubic-bezier(0.4, 0, 0.2, 1)
+    both;
+  will-change: clip-path;
+}
+
+/* Sequential reveal: a, then b, then c - one by one */
+.widgetView .mood:not([notransition]) .cs-origin-cover-shape-a {
+  animation-delay: calc(1.9s + var(--transdelay, 0s));
+  animation-duration: 1.4s;
+}
+
+.widgetView .mood:not([notransition]) .cs-origin-cover-shape-b {
+  animation-delay: calc(1.4s + var(--transdelay, 0s));
+  animation-duration: 1.3s;
+}
+
+.widgetView .mood:not([notransition]) .cs-origin-cover-shape-c {
+  animation-delay: calc(0.9s + var(--transdelay, 0s));
+  animation-duration: 1.2s;
+}
+
+/* CTA shapes - sequential reveal: a, then b, then c - one by one */
+.widgetView .mood:not([notransition]) .cs-origin-cta-shape-a {
+  animation-delay: calc(1.9s + var(--transdelay, 0s));
+  animation-duration: 1.4s;
+}
+
+.widgetView .mood:not([notransition]) .cs-origin-cta-shape-b {
+  animation-delay: calc(1.4s + var(--transdelay, 0s));
+  animation-duration: 1.3s;
+}
+
+.widgetView .mood:not([notransition]) .cs-origin-cta-shape-c {
+  animation-delay: calc(0.8s + var(--transdelay, 0s));
+  animation-duration: 1.2s;
+}
+
+/* Title shapes - bottom to top mask reveal */
+.widgetView .mood:not([notransition]) [class*="cs-origin-title-shape"] {
+  clip-path: inset(100% 0 0 0);
+  animation: cs-origin-mask-reveal-bottom-top 1.6s cubic-bezier(0.4, 0, 0.2, 1)
+    both;
+  will-change: clip-path;
+}
+
+/* Title shapes - sequential reveal: a, then b - one by one */
+.widgetView .mood:not([notransition]) .cs-origin-title-shape-a {
+  animation-delay: calc(0.4s + var(--transdelay, 0s));
+  animation-duration: var(--dt-duration-1000);
+}
+
+.widgetView .mood:not([notransition]) .cs-origin-title-shape-b {
+  animation-delay: calc(0.6s + var(--transdelay, 0s));
+  animation-duration: 0.8s;
+}
+
+/* ================================
+   Keyframes
+   ================================ */
+/* Bottom to top mask reveal for cover shapes */
+@keyframes cs-origin-mask-reveal-bottom-top {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Original reveal animation for CTA shapes */
+@keyframes cs-origin-reveal {
+  from {
+    opacity: var(--dt-opacity-0);
+    transform: translate(0, 20px);
+  }
+
+  to {
+    opacity: var(--dt-opacity-100);
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes cs-origin-reveal-rtl {
+  0% {
+    opacity: var(--dt-opacity-0);
+    transform: translate(80px, 0);
+  }
+
+  60% {
+    opacity: var(--dt-opacity-100);
+    transform: translate(-6px, 0);
+  }
+
+  100% {
+    opacity: var(--dt-opacity-100);
+    transform: translate(0, 0);
+  }
+}
+
+.bg-shapes-slide-container {
+  z-index: unset;
+}
+
+/* Bg Shape line */
+.cs-bgshape-line-top {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-160);
+  border-bottom: var(--dt-border-1) var(--dt-border-solid)
+    rgba(var(--th-slide-contrast), 1);
+  background-color: rgba(var(--th-slide-primary), 0.2);
+  position: var(--dt-position-absolute);
+  z-index: var(--dt-z-3);
+  top: var(--dt-position-0);
+}
+
+.cs-bgshape-line-bottom {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-160);
+  border-top: var(--dt-border-1) var(--dt-border-solid)
+    rgba(var(--th-slide-contrast), 1);
+  background-color: rgba(var(--th-slide-primary), 0.2);
+  position: var(--dt-position-absolute);
+  z-index: var(--dt-z-3);
+  bottom: var(--dt-position-0);
+}
+
+.cs-bgshape-line-left {
+  width: var(--dt-size-96);
+  height: var(--dt-size-100p);
+  border-right: var(--dt-border-1) var(--dt-border-solid)
+    rgba(var(--th-slide-contrast), 1);
+  background-color: rgba(var(--th-slide-primary), 0.2);
+  position: var(--dt-position-absolute);
+  z-index: var(--dt-z-3);
+  left: var(--dt-position-0);
+  top: var(--dt-position-0);
+}
+
+.cs-bgshape-line-right {
+  width: var(--dt-size-96);
+  height: var(--dt-size-100p);
+  border-left: var(--dt-border-1) var(--dt-border-solid)
+    rgba(var(--th-slide-contrast), 1);
+  background-color: rgba(var(--th-slide-primary), 0.2);
+  position: var(--dt-position-absolute);
+  z-index: var(--dt-z-3);
+  right: var(--dt-position-0);
+  top: var(--dt-position-0);
+}
+
+.cs-origin-design-footer-shape-style-a {
+  position: var(--dt-position-absolute);
+  width: 8%;
+  height: 14%;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(var(--th-slide-color1));
+  clip-path: polygon(100% 0, 0% 100%, 100% 100%);
+}
+
+[data-footer-number="false"] .cs-origin-design-footer-shape-style-a {
+  display: none;
+}
+
+[data-footer-number="true"] .cs-origin-design-footer-shape-style-a {
+  display: block;
+}

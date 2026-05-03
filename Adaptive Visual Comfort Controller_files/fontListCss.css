@@ -1,0 +1,472 @@
+/* H Series */
+
+.commonLayout .h1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 136px;
+    line-height: normal;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 112px;
+    line-height: normal;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h3 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 88px;
+    line-height: normal;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h4 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 1.28;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h5 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 1.28;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h6 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1.33;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h7 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h8 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.54;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h9 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.48;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h10 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.54;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .h11 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+/* P Series */
+
+.commonLayout .p1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1.33;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p3 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.56;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p4 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.57;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p5 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p6 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.52;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p7 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.54;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p8 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: normal;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.commonLayout .p9 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.58;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+/* N Series */
+
+.commonLayout .n1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 216px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 160px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n3 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 112px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n4 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 80px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n5 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n6 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 56px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n7 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n8 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n9 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .n10 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+/* Highlight Series */
+
+.commonLayout .hl1 {
+    font-family: "Inter";
+    font-weight: 700;
+    font-style: normal;
+}
+
+.commonLayout .hl2 {
+    font-family: "Inter";
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Quote Series */
+
+.commonLayout .q1 {
+    font-family: "Interr";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 1.28;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .q2 {
+    font-family: "Interr";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1.33;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .q3 {
+    font-family: "Interr";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+.commonLayout .q4 {
+    font-family: "Interr";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.48;
+    letter-spacing: normal;
+    text-wrap-style: balance;
+}
+
+/* Label Series */
+
+.commonLayout .l1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.commonLayout .l2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+/* Custom Quote Fonts */
+
+.grandhotel {
+    font-family: "Grand Hotel";
+    font-size: 56px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.26;
+    letter-spacing: 0.22px;
+}
+
+.bebasneue {
+    font-family: "Bebas Neue";
+    font-size: 72px;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: -0.54px;
+}
+
+.sriracha {
+    font-family: Sriracha;
+    font-size: 44px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.15;
+    letter-spacing: -1.2px;
+}
+
+.niconne {
+    font-family: "Niconne", cursive;
+    font-size: 150px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.12;
+    letter-spacing: -1.68px;
+}
+.Delicious_Handrawn {
+    font-family: "Delicious Handrawn", cursive;
+    font-size: 48px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.12;
+    letter-spacing: -1.68px;
+}
+
+.Caveat_Brush {
+    font-family: "Caveat Brush", cursive;
+    font-size: 72px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.2;
+}
+
+.worksans {
+    font-family: "Work Sans", sans-serif;
+    font-size: 180px;
+    font-weight: 800;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 0.9;
+    letter-spacing: -1px;
+}
+
+/* .raleway {
+    font-family: Raleway;
+    font-size: 200px;
+    font-weight: 900;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 0.85;
+    letter-spacing: -2px;
+} */
+
+/* Custom Number Fonts */
+
+.Digital-Dismay {
+    font-family: "Digital Dismay";
+    font-size: 240px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: normal;
+    letter-spacing: 24px;
+}
+.DkCrayonCrumble-ddll {
+    font-family: "DK Crayon Crumble";
+    font-size: 96px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: auto;
+}

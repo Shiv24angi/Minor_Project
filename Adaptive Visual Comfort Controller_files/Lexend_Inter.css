@@ -1,0 +1,371 @@
+/* H Series */
+
+.Lexend_Inter .h1 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 136px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h2 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 112px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h3 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 88px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h4 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h5 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h6 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h7 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h8 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h9 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h10 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .h11 {
+    font-family: "Lexend";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.18;
+    letter-spacing: -0.029em;
+    text-wrap-style: balance;
+}
+
+/* P Series */
+
+.Lexend_Inter .p1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p3 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p4 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p5 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p6 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p7 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p8 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+.Lexend_Inter .p9 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.46;
+    letter-spacing: normal;
+    text-wrap-style: pretty;
+}
+
+/* N Series */
+
+.Lexend_Inter .n1 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 216px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n2 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 160px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n3 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 112px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n4 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n5 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n6 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n7 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n8 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n9 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .n10 {
+    font-family: "Big Shoulders Display";
+    font-style: normal;
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: normal;
+}
+
+/* Highlight Series */
+
+.Lexend_Inter .hl1 {
+    font-family: "Lexend";
+    font-weight: 400;
+    font-style: italic;
+}
+
+.Lexend_Inter .hl2 {
+    font-family: "Inter";
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* New Series */
+
+
+
+.Lexend_Inter .q1 {
+    font-family: "Lexend";
+
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 1.25;
+    letter-spacing: 0.01em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .q2 {
+    font-family: "Lexend";
+
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1.25;
+    letter-spacing: 0.03em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .q3 {
+    font-family: "Lexend";
+
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: 0.06em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .q4 {
+    font-family: "Lexend";
+
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.25;
+    letter-spacing: 0.020em;
+    text-wrap-style: balance;
+}
+
+.Lexend_Inter .l1 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: normal;
+    letter-spacing: normal;
+}
+
+.Lexend_Inter .l2 {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: normal;
+    letter-spacing: normal;
+}

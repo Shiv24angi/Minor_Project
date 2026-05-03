@@ -1,0 +1,896 @@
+/* ========================================
+   ROOT CSS VARIABLES - Layout Controls
+   ======================================== */
+:root {
+  /* ========================================
+               LAYOUT MARGINS & SPACING
+               ======================================== */
+  /* Layout Primary Margin Left Small - Start */
+  --layout-primary-margin-left-small: var(--dt-spacing-40);
+  /* Layout Primary Margin Left Small - End */
+  /* Layout Primary Margin Right Small - Start */
+  --layout-primary-margin-right-small: var(--dt-spacing-40);
+  /* Layout Primary Margin Right Small - End */
+  /* Layout Primary Margin Top Small - Start */
+  --layout-primary-margin-top-small: var(--dt-spacing-40);
+  /* Layout Primary Margin Top Small - End */
+  /* Layout Primary Margin Bottom Small - Start */
+  --layout-primary-margin-bottom-small: var(--dt-spacing-40);
+  /* Layout Primary Margin Bottom Small - End */
+  /* Layout Primary Margin Left Medium - Start */
+  --layout-primary-margin-left-medium: var(--dt-spacing-64);
+  /* Layout Primary Margin Left Medium - End */
+  /* Layout Primary Margin Right Medium - Start */
+  --layout-primary-margin-right-medium: var(--dt-spacing-64);
+  /* Layout Primary Margin Right Medium - End */
+  /* Layout Primary Margin Top Medium - Start */
+  --layout-primary-margin-top-medium: var(--dt-spacing-64);
+  /* Layout Primary Margin Top Medium - End */
+  /* Layout Primary Margin Bottom Medium - Start */
+  --layout-primary-margin-bottom-medium: var(--dt-spacing-64);
+  /* Layout Primary Margin Bottom Medium - End */
+  /* Layout Primary Margin Left Large - Start */
+  --layout-primary-margin-left-large: var(--dt-spacing-120);
+  /* Layout Primary Margin Left Large - End */
+  /* Layout Primary Margin Right Large - Start */
+  --layout-primary-margin-right-large: var(--dt-spacing-120);
+  /* Layout Primary Margin Right Large - End */
+  /* Layout Primary Margin Top Large - Start */
+  --layout-primary-margin-top-large: var(--dt-spacing-120);
+  /* Layout Primary Margin Top Large - End */
+  /* Layout Primary Margin Bottom Large - Start */
+  --layout-primary-margin-bottom-large: var(--dt-spacing-120);
+  /* Layout Primary Margin Bottom Large - End */
+  /* Layout Primary Margin - Start */
+  --layout-primary-margin: var(--dt-spacing-80);
+  /* Layout Primary Margin - End */
+  /* Layout Primary Margin Top - Start */
+  --layout-primary-margin-top: var(--dt-spacing-80);
+  /* Layout Primary Margin Top - End */
+  /* Layout Primary Margin Bottom - Start */
+  --layout-primary-margin-bottom: var(--dt-spacing-80);
+  /* Layout Primary Margin Bottom - End */
+  /* Layout Primary Margin Right - Start */
+  --layout-primary-margin-right: var(--dt-spacing-80);
+  /* Layout Primary Margin Right - End */
+  /* Layout Primary Margin Left - Start */
+  --layout-primary-margin-left: var(--dt-spacing-80);
+  /* Layout Primary Margin Left - End */
+  /* Layout Secondary Margin - Start */
+  --layout-secondary-margin: var(--dt-spacing-160);
+  /* Layout Secondary Margin - End */
+  /* Layout Secondary Margin Left - Start */
+  --layout-secondary-margin-left: var(--dt-spacing-160);
+  /* Layout Secondary Margin Left - End */
+  /* Layout Secondary Margin Right - Start */
+  --layout-secondary-margin-right: var(--dt-spacing-160);
+  /* Layout Secondary Margin Right - End */
+  /* Layout Secondary Margin Bottom - Start */
+  --layout-secondary-margin-bottom: var(--dt-spacing-160);
+  /* Layout Secondary Margin Bottom - End */
+  /* Layout Secondary Margin Top - Start */
+  --layout-secondary-margin-top: var(--dt-spacing-160);
+  /* Layout Secondary Margin Top - End */
+}
+
+/* ========================================
+             GAP CONTROLS - Left/Right Layouts
+             ======================================== */
+/* Layout Left Right Title Presenter Gap - Start */
+.cf-layout-left-right-title-presenter-gap {
+  gap: var(--dt-gap-node-element-xxxl);
+}
+
+/* Layout Left Right Title Presenter Gap - End */
+/* Layout Left Right Placeholder Title Gap - Start */
+.cf-layout-left-right-placeholder-title-gap {
+  gap: var(--dt-gap-node-element-l);
+}
+
+/* Layout Left Right Placeholder Title Gap - End */
+/* Layout Left Right Label Title CTA Button Gap - Start */
+.cf-layout-left-right-label-title-cta-button-gap {
+  gap: var(--dt-gap-title-element-xl);
+}
+
+/* Layout Left Right Label Title CTA Button Gap - End */
+/* Layout Left Right Label Title Gap - Start */
+.cf-layout-left-right-label-title-gap {
+  gap: var(--dt-gap-title-element-xl);
+}
+
+/* Layout Left Right Label Title Gap - End */
+/* Layout Left Right Title CTA Button Gap - Start */
+.cf-layout-left-right-title-cta-button-gap {
+  gap: var(--dt-gap-title-element-xl);
+}
+
+/* Layout Left Right Title CTA Button Gap - End */
+/* Layout Left Right Title Subtitle Gap - Start */
+.cf-layout-left-right-title-subtitle-gap {
+  gap: var(--dt-gap-node-element-xl);
+}
+
+/* Layout Left Right Title Subtitle Gap - End */
+/* Layout Left Right Subtitle CTA Button Gap - Start */
+.cf-layout-left-right-subtitle-cta-button-gap {
+  gap: var(--dt-gap-title-element-xl);
+}
+
+/* Layout Left Right Subtitle CTA Button Gap - End */
+/* ========================================
+             GAP CONTROLS - General
+             ======================================== */
+/* Layout Vertical Gap - Start */
+/* Layout Vertical Gap - End */
+/* Layout Horizontal Gap - Start */
+/* Layout Horizontal Gap - End */
+/* Unique Layout Horizontal Gap - Start */
+.cf-unique-layout-horizontal-gap {
+  gap: var(--dt-spacing-144);
+}
+
+/* Unique Layout Horizontal Gap - End */
+/* Layout Vertical Gap Small - Start */
+/* Layout Vertical Gap Small - End */
+/* ========================================
+             GAP CONTROLS - Top/Bottom Layouts
+             ======================================== */
+/* Layout Top Bottom Title Presenter Gap - Start */
+.cf-layout-top-bottom-title-presenter-gap {
+  gap: var(--dt-gap-node-element-xxxl);
+}
+
+/* Layout Top Bottom Title Presenter Gap - End */
+/* Layout Top Bottom Placeholder Title Gap - Start */
+.cf-layout-top-bottom-placeholder-title-gap {
+  gap: var(--dt-gap-title-element-l);
+}
+
+/* Layout Top Bottom Placeholder Title Gap - End */
+/* Layout Top Bottom Label Title CTA Button Gap - Start */
+.cf-layout-top-bottom-label-title-cta-button-gap {
+  gap: var(--dt-gap-node-element-l);
+}
+
+/* Layout Top Bottom Label Title CTA Button Gap - End */
+/* Layout Top Bottom Label Title Gap - Start */
+.cf-layout-top-bottom-label-title-gap {
+  gap: var(--dt-gap-title-element-m);
+}
+
+/* Layout Top Bottom Label Title Gap - End */
+/* Layout Top Bottom Title CTA Button Gap - Start */
+.cf-layout-top-bottom-title-cta-button-gap {
+  gap: var(--dt-gap-vertical-xxxxl);
+}
+
+/* Layout Top Bottom Title CTA Button Gap - End */
+/* ========================================
+             GAP CONTROLS - Target Classes
+             ======================================== */
+/* Title Container - Start */
+.ci-title-container {
+  overflow: var(--dt-overflow-hidden);
+}
+
+/* Title Container - End */
+/* Target Classes Gap - Start */
+#three-cover-focus-right-absolute #containerB .ci-title-container .ci-title-group .ci-label-title-subtitle-group .cf-layout-top-bottom-title-subtitle-gap {
+  gap: var(--dt-gap-node-element-l) !important;
+}
+
+#three-cover-focus-right-absolute #containerB .ci-title-container .ci-title-group .ci-label-title-subtitle-group.cf-layout-top-bottom-label-title-gap {
+  gap: var(--dt-gap-title-element-l) !important;
+}
+
+.ci-layout-arrangement-vertical .ci-title-container .ci-title-group .cf-layout-top-bottom-title-subtitle-gap {
+  gap: var(--dt-gap-node-element-m) !important;
+}
+
+.ci-layout-arrangement-horizontal .ci-title-container .ci-title-group .cf-layout-top-bottom-title-subtitle-gap {
+  gap: var(--dt-gap-node-element-l) !important;
+}
+
+.ci-layout-arrangement-horizontal .ci-layout-arrangement-vertical .ci-title-container .ci-title-group .cf-layout-top-bottom-title-subtitle-gap {
+  gap: var(--dt-gap-node-element-l) !important;
+}
+
+.ci-layout-arrangement-vertical .ci-layout-arrangement-horizontal .ci-title-container .ci-title-group .ci-label-title-subtitle-group .cf-layout-top-bottom-label-title-gap,
+.ci-layout-arrangement-vertical .ci-layout-arrangement-horizontal .ci-title-container .ci-title-group .cf-layout-top-bottom-title-subtitle-gap {
+  gap: var(--dt-gap-title-element-m) !important;
+}
+
+.ci-layout-arrangement-horizontal .ci-layout-arrangement-vertical .ci-title-container .cf-layout-top-bottom-title-cta-button-gap,
+.ci-layout-arrangement-vertical .ci-layout-arrangement-horizontal .ci-title-container .cf-layout-top-bottom-title-cta-button-gap,
+.ci-layout-arrangement-vertical .ci-title-container .cf-layout-top-bottom-title-cta-button-gap {
+  gap: var(--dt-gap-node-element-l) !important;
+}
+
+/* Target Classes Gap - End */
+/* Layout Horizontal Gap Cover - Start */
+/* Layout Horizontal Gap Cover - End */
+/* ========================================
+             SECONDARY LAYOUT MARGINS - Top, Bottom, Left, Right
+             ======================================== */
+/* Title Container Left - Start */
+.cs-title-container-left {
+  width: var(--dt-size-auto);
+  min-width: var(--dt-size-0);
+  max-width: var(--dt-size-100p);
+  height: var(--dt-size-100p);
+  overflow: var(--dt-overflow-hidden);
+}
+
+/* Title Container Left - End */
+/* Placeholder Group - Start */
+.cs-placeholder-group {
+  width: var(--dt-size-auto);
+  max-width: var(--dt-size-100p);
+  height: var(--dt-size-auto);
+  max-height: var(--dt-size-50p);
+  box-sizing: var(--dt-box-sizing-border);
+  position: var(--dt-position-relative);
+}
+
+/* Placeholder Group - End */
+/* Title Group - Start */
+.cs-title-group {
+  width: var(--dt-size-100p);
+  flex: 1 1 auto;
+  min-height: var(--dt-size-0);
+  overflow-y: var(--dt-overflow-auto);
+  display: var(--dt-display-flex);
+  overflow: var(--dt-overflow-hidden);
+  flex-direction: var(--dt-flex-col);
+  z-index: var(--dt-z-1);
+}
+
+/* Title Group - End */
+/* Title Subtitle Group - Start */
+.cs-title-subtitle-group {
+  width: var(--dt-size-100p);
+  min-height: var(--dt-size-0);
+  overflow-y: var(--dt-overflow-auto);
+  overflow: var(--dt-overflow-hidden);
+}
+
+/* Title Subtitle Group - End */
+/* Placeholder Title Group - Start */
+.cs-placeholder-title-group {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-70p);
+  flex: 1 1 var(--dt-keyword-auto);
+  overflow: var(--dt-overflow-hidden);
+  display: var(--dt-display-flex);
+  box-sizing: var(--dt-box-sizing-border);
+  position: var(--dt-position-relative);
+  flex-direction: var(--dt-flex-col);
+}
+
+/* Placeholder Title Group - End */
+/* Title Group Top - Start */
+.cs-title-group-top {
+  width: var(--dt-size-auto);
+  flex: 0 0 70%;
+  min-width: var(--dt-size-0);
+}
+
+/* Title Group Top - End */
+/* CTA Title Group Top - Start */
+.cs-cta-title-group-top {
+  width: var(--dt-size-50p);
+  height: var(--dt-size-auto);
+  overflow: var(--dt-overflow-hidden);
+}
+
+/* CTA Title Group Top - End */
+/* Title Style - Start */
+.cs-title {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-auto);
+  color: rgba(var(--th-slide-contrast), 1);
+  overflow: var(--dt-overflow-hidden);
+  box-sizing: var(--dt-box-sizing-border);
+}
+
+/* Title Style - End */
+/* Subtitle Style - Start */
+.cs-subtitle {
+  width: var(--dt-size-100p);
+  height: var(--dt-keyword-auto);
+  color: rgba(var(--th-slide-secondary), 1);
+  overflow: var(--dt-overflow-hidden);
+  box-sizing: var(--dt-box-sizing-border);
+}
+
+/* Subtitle Style - End */
+/* H1 Title Style - Start */
+.h1.cs-title {
+  padding-bottom: var(--dt-spacing-16);
+}
+
+/* H1 Title Style - End */
+/* Container Padding Left - Start */
+.cf-container-padding-left {
+  padding-left: var(--layout-primary-margin-left);
+}
+
+/* Container Padding Left - End */
+/* Container Padding Right - Start */
+.cf-container-padding-right {
+  padding-right: var(--layout-primary-margin-right);
+}
+
+/* Container Padding Right - End */
+/* Container Padding Top - Start */
+.cf-container-padding-top {
+  padding-top: var(--layout-primary-margin-top);
+}
+
+/* Container Padding Top - End */
+/* Container Padding Bottom - Start */
+.cf-container-padding-bottom {
+  padding-bottom: var(--layout-primary-margin-bottom);
+}
+
+/* Container Padding Bottom - End */
+/* Container Title Padding Left - Start */
+.cf-container-title-padding-left {
+  padding-left: var(--layout-primary-margin-left);
+}
+
+/* Container Title Padding Left - End */
+/* Container Title Padding Right - Start */
+.cf-container-title-padding-right {
+  padding-right: var(--layout-primary-margin-right);
+}
+
+/* Container Title Padding Right - End */
+/* Container Title Padding Top - Start */
+.cf-container-title-padding-top {
+  padding-top: var(--layout-primary-margin-top);
+}
+
+/* Container Title Padding Top - End */
+/* Container Title Padding Bottom - Start */
+.cf-container-title-padding-bottom {
+  padding-bottom: var(--layout-primary-margin-bottom);
+}
+
+/* Container Title Padding Bottom - End */
+/* ========================================
+             FLEX & ALIGNMENT UTILITIES
+             ======================================== */
+/* Flex Direction Row - Start */
+.cs-flex-direction-row {
+  flex-direction: var(--dt-flex-row);
+  display: var(--dt-display-flex);
+}
+
+/* Flex Direction Row - End */
+/* Flex Direction Column - Start */
+.cs-flex-direction-column {
+  flex-direction: var(--dt-flex-col);
+  display: var(--dt-display-flex);
+}
+
+/* Flex Direction Column - End */
+/* Presenter Align Two Vertical Flexible Cover - Start */
+.cf-layout-container-b-two-vertical-flexible-cover .presenter-align {
+  display: var(--dt-display-flex);
+  justify-content: var(--dt-justify-center);
+  align-items: var(--dt-items-center);
+}
+
+/* Presenter Align Two Vertical Flexible Cover - End */
+/* Subtitle Holder Align Center - Start */
+.subtitle-holder-align-center {
+  display: var(--dt-display-flex);
+  justify-content: var(--dt-justify-center);
+  align-items: var(--dt-items-center);
+  text-align: var(--dt-text-center);
+}
+
+/* Subtitle Holder Align Center - End */
+/* Presenter Holder Align Center - Start */
+.presenter-holder-align-center {
+  display: var(--dt-display-flex);
+  justify-content: var(--dt-justify-center);
+  align-items: var(--dt-items-center);
+}
+
+/* Presenter Holder Align Center - End */
+/* ========================================
+             FULL GRAPHIC LAYOUT
+             ======================================== */
+/* Full Graphic Layout Logo Grid - Start */
+.ci-two-vertical-flexible-cover .cs-element-logogrid-holder .ci-logogrid-container {
+  justify-content: var(--dt-justify-center);
+}
+
+/* Full Graphic Layout Logo Grid - End */
+/* ========================================
+             CTA LAYOUT
+             ======================================== */
+/* CTA Layout Gap Split - Start */
+/* CTA Layout Gap Split - End */
+/* CTA Layout Left Right Title Subtitle Gap - Start */
+.cf-layout-left-right-title-subtitle-gap-cta {
+  gap: var(--dt-gap-title-element-xxxxl);
+}
+
+/* CTA Layout Left Right Title Subtitle Gap - End */
+/* ========================================
+             SECTION BREAK LAYOUT
+             ======================================== */
+/* Section Break Vertical Gap - Start */
+/* Section Break Vertical Gap - End */
+/* ========================================
+             TWO VERTICAL FLEXIBLE - TITLE WIDTH
+             ======================================== */
+/* Two Vertical Flexible Title Width - Start */
+/* Two Vertical Flexible Title Width - End */
+/* Slide Background Overlay - Start */
+.slide-background-overlay {
+  opacity: var(--dt-opacity-0);
+}
+
+/* Slide Background Overlay - End */
+/* ========================================
+             FOOTER CLASSES
+             ======================================== */
+/* Footer Container - Start */
+.cs-footer-container {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-auto);
+  display: var(--dt-display-flex);
+  flex-direction: var(--dt-flex-row);
+  box-sizing: var(--dt-box-sizing-border);
+  justify-content: var(--dt-justify-between);
+  align-items: var(--dt-items-end);
+  bottom: var(--dt-position-0);
+  left: var(--dt-position-0);
+  pointer-events: var(--dt-pointer-events-none);
+  padding: var(--dt-spacing-28) var(--dt-spacing-40) var(--dt-spacing-28) var(--dt-spacing-80);
+  z-index: var(--dt-z-4);
+  position: var(--dt-position-absolute);
+}
+
+/* Footer Container - End */
+/* Fixed Footer Container - Start */
+.cs-fixed-footer-container {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-100p);
+  display: var(--dt-display-flex);
+  flex-direction: var(--dt-flex-row);
+  box-sizing: var(--dt-box-sizing-border);
+  justify-content: var(--dt-justify-between);
+  align-items: var(--dt-items-end);
+  bottom: var(--dt-position-0);
+  left: var(--dt-position-0);
+  pointer-events: var(--dt-pointer-events-none);
+  position: var(--dt-position-absolute);
+  padding: var(--dt-spacing-40) var(--dt-spacing-48) var(--dt-spacing-40) var(--dt-spacing-80);
+  z-index: var(--dt-z-1);
+}
+
+/* Fixed Footer Container - End */
+/* Text Number Container - Start */
+.cs-text-number-container {
+  width: var(--dt-size-auto);
+  height: var(--dt-size-auto);
+  display: var(--dt-display-flex);
+  align-items: var(--dt-items-end);
+  justify-content: var(--dt-justify-end);
+  flex-direction: var(--dt-flex-row);
+  box-sizing: var(--dt-box-sizing-border);
+  pointer-events: var(--dt-pointer-events-none);
+}
+
+/* Text Number Container - End */
+/* Footer Logo - Start */
+.cs-footer-logo {
+  transform-origin: left;
+  width: var(--dt-size-auto);
+  max-width: var(--dt-size-30p);
+  height: var(--dt-size-20);
+  pointer-events: var(--dt-pointer-events-none);
+  margin-top: var(--dt-keyword-auto);
+}
+
+/* Footer Logo - End */
+/* Footer Text - Start */
+.cs-footer-text {
+  color: rgba(var(--th-slide-contrast), 0.5);
+  pointer-events: var(--dt-pointer-events-none);
+}
+
+/* Footer Text - End */
+/* Footer Secondary Text - Start */
+.cs-footer-secondary-text {
+  color: rgba(var(--th-slide-contrast), 0.5);
+  pointer-events: var(--dt-pointer-events-none);
+  margin-left: var(--dt-spacing-16);
+  padding-left: var(--dt-spacing-16);
+  border-left: var(--dt-border-1) var(--dt-border-solid) rgba(var(--th-slide-contrast), 0.5);
+}
+
+/* Footer Secondary Text - End */
+/* Footer Number - Start */
+.cs-footer-number {
+  color: rgba(var(--th-slide-primary), 1);
+  pointer-events: var(--dt-pointer-events-none);
+  justify-content: var(--dt-justify-end);
+  z-index: var(--dt-z-2);
+}
+
+/* Footer Number - End */
+/* Footer Custom Shape - Start */
+.cs-footer-custom-shape::before {
+  content: "";
+  position: var(--dt-position-absolute);
+  width: 140px;
+  height: 140px;
+  right: var(--dt-position-0);
+  bottom: var(--dt-position-0);
+  background-color: rgb(var(--th-slide-color1));
+  clip-path: polygon(0 0, 100% 100%, 100% 0);
+  transform: rotate(90deg);
+  z-index: -1;
+}
+
+/* Footer Custom Shape - End */
+/* Sticky Footer Number - Start */
+.cs-sticky-footer-number {
+  color: rgba(var(--th-slide-contrast), 1);
+  pointer-events: var(--dt-pointer-events-none);
+  width: var(--dt-size-fit);
+  align-self: self-end;
+  align-items: var(--dt-items-end);
+  justify-content: var(--dt-justify-end);
+  flex-flow: column;
+  display: var(--dt-display-flex);
+}
+
+/* Sticky Footer Number - End */
+/* Key Single Number Text - Start */
+.cs-key-single-number-text {
+  color: rgb(var(--th-slide-color2));
+  width: var(--dt-size-100p);
+  max-width: var(--dt-size-30p);
+}
+
+/* Key Single Number Text - End */
+/* Footer Message - Start */
+[data-footer-message="true"][data-footer-logo="false"] .cs-text-number-container {
+  justify-content: var(--dt-justify-end);
+  right: var(--layout-primary-margin-right);
+  left: unset;
+}
+
+/* Footer Message - End */
+/* Footer Hidden - Start */
+/* Footer Hidden - End */
+/* Footer Logo Image - Start */
+.slide-container .slide-element .ci-footer-container .ci-footer-logo .img {
+  width: var(--dt-size-100p);
+  height: var(--dt-size-100p);
+}
+
+/* Footer Logo Image - End */
+/* Footer Image - Start */
+.cs-footer-logo img,
+.footer-logo {
+  height: var(--dt-size-100p);
+  width: var(--dt-size-auto);
+  object-fit: var(--dt-object-fit-contain);
+  display: var(--dt-display-block);
+}
+
+/* Footer Image - End */
+/* ========================================
+             COVER-CTA-SECTION BREAK - LAYOUT PROPS
+             ======================================== */
+/* Single Title Label Layout - Start */
+[data-slide-menu-name="cfg-cover-logo"] [graphic-menu-name="cfg-logo-single"] .cs-element-logogrid-holder .ci-logo-item {
+  height: var(--dt-size-152);
+  display: var(--dt-display-flex);
+  justify-content: var(--dt-justify-center);
+  align-items: var(--dt-items-center);
+}
+
+/* Single Title Label Layout - End */
+/* CTA Layout Single Title - Start */
+#single-title .ci-ver-alignment-bottom .ci-title-container .ci-title-group {
+  align-items: var(--dt-items-start);
+}
+
+/* CTA Layout Single Title - End */
+/* Section Break Layout - Start */
+.cf-layout-content-group-three-cover-focus-right [graphic-menu-name="cfg-section-break-horizontal-sequence"] .ci-template-container {
+  display: var(--dt-display-flex);
+  align-items: var(--dt-items-end);
+}
+
+/* Section Break Layout - End */
+/* CTA Logo Title Subtitle Layout - Start */
+[data-slide-menu-name="cfg-cta-logo-title-subtitle"] .ci-containerA.ci-layout-container {
+  display: var(--dt-display-flex);
+  align-items: var(--dt-items-end);
+}
+
+/* CTA Logo Title Subtitle Layout - End */
+/* Two Horizontal Template Container - Start */
+.ci-two-horizontal .ci-template-container,
+.ci-two-horizontal-reverse .ci-template-container {}
+
+/* Two Horizontal Template Container - End */
+/* Two Vertical Flexible Template Container - Start */
+.ci-two-vertical-flexible .ci-template-container {
+  align-items: var(--dt-items-start);
+}
+
+/* Two Vertical Flexible Template Container - End */
+/* Footer Logo Bottom Padding Override - Start */
+/* .slide-container[data-footer-logo="true"] .ci-two-horizontal .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-reverse .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-reverse .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-reverse-hero .ci-containerA.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-reverse-hero .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-vertical-flexible .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-vertical-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-vertical-diagram .ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-vertical-flexible .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-horizontal-diagram .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-three-focus-bottom .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-top-split-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-three-focus-top .ci-containerA.ci-bleed-enabled.cf-bleed-top,
+.slide-container[data-footer-logo="true"] .ci-three-focus-split-bottom-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-three-focus-split-bottom-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-three-focus-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-logo="true"] .ci-three-focus-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-logo="true"] .ci-two-vertical-flexible-reverse-hero .ci-containerB.cf-primary-margin-bottom {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) / 2);
+} */
+/* Footer Logo Bottom Padding Override - End */
+/* Footer Message Bottom Padding Override - Start */
+/* .slide-container[data-footer-message="true"] .ci-two-horizontal .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-reverse .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-reverse .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-reverse-hero .ci-containerA.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-reverse-hero .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-vertical-flexible .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-vertical-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-vertical-diagram .ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-vertical-flexible .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-two-horizontal-diagram .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-three-focus-bottom .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-top-split-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-three-focus-top .ci-containerA.ci-bleed-enabled.cf-bleed-top,
+.slide-container[data-footer-message="true"] .ci-three-focus-split-bottom-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-three-focus-split-bottom-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-three-focus-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-message="true"] .ci-three-focus-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-message="true"] .ci-two-vertical-flexible-reverse-hero .ci-containerB.cf-primary-margin-bottom {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) / 2);
+} */
+/* Footer Message Bottom Padding Override - End */
+/* Footer Number Bottom Padding Override - Start */
+/* .slide-container[data-footer-number="true"] .ci-two-horizontal .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-reverse .ci-containerA.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-reverse .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-reverse-hero .ci-containerA.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-reverse-hero .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-vertical-flexible .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-vertical-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-vertical-diagram .ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-vertical-flexible .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-diagram .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-two-horizontal-diagram .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-three-focus-bottom .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-top-split-horizontal .ci-containerB.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-three-focus-top .ci-containerA.ci-bleed-enabled.cf-bleed-top,
+.slide-container[data-footer-number="true"] .ci-three-focus-split-bottom-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-three-focus-split-bottom-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-three-focus-right .ci-containerB.cf-primary-margin-bottom,
+.slide-container[data-footer-number="true"] .ci-three-focus-right .ci-containerC.ci-bleed-enabled.cf-bleed-bottom,
+.slide-container[data-footer-number="true"] .ci-two-vertical-flexible-reverse-hero .ci-containerB.cf-primary-margin-bottom {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) / 2);
+} */
+/* Footer Number Bottom Padding Override - End */
+/* Full Graphic Footer Bottom Padding Override - Start */
+/* .ci-full-graphic .slide-container[data-footer-logo="true"] #single #containerA .ci-bleed-enabled.cf-bleed-bottom,
+.ci-full-graphic .slide-container[data-footer-message="true"] #single #containerA .ci-bleed-enabled.cf-bleed-bottom,
+.ci-full-graphic .slide-container[data-footer-number="true"] #single #containerA .ci-bleed-enabled.cf-bleed-bottom {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) / 3);
+} */
+/* Full Graphic Footer Bottom Padding Override - End */
+/* Items Start Important - Start */
+.cf-items-start-important {
+  display: var(--dt-display-flex) !important;
+  align-items: var(--dt-items-start) !important;
+}
+
+/* Items Start Important - End */
+/* Single Title Group Justify End - Start */
+.cf-layout-container-a-single-title .ci-title-group {
+  justify-content: var(--dt-justify-end) !important;
+}
+
+/* Single Title Group Justify End - End */
+/* Text Element Style - Start */
+.cs-text-element {}
+
+/* Text Element Style - End */
+/* Two Vertical Full Image Logo Grid Label Title Gap - Start */
+.ci-two-vertical-full-image-logo-grid .cf-layout-top-bottom-label-title-gap {
+  gap: var(--dt-gap-title-element-l);
+}
+
+/* Two Vertical Full Image Logo Grid Label Title Gap - End */
+/* ========================================
+             BLEED COVER LAYOUT
+             ======================================== */
+/* Bleed Cover Top - Start */
+.ci-bleed-enabled.cf-bleed-top-cover {
+  padding-top: calc(var(--layout-primary-margin-top) * 1.2);
+}
+
+/* Bleed Cover Top - End */
+/* Bleed Cover Bottom - Start */
+.ci-bleed-enabled.cf-bleed-bottom-cover {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) * 1.2);
+}
+
+/* Bleed Cover Bottom - End */
+/* Bleed Cover Right - Start */
+.ci-bleed-enabled.cf-bleed-right-cover {
+  padding-right: calc(var(--layout-primary-margin-right) * 2);
+}
+
+/* Bleed Cover Right - End */
+/* Bleed Cover Left - Start */
+.ci-bleed-enabled.cf-bleed-left-cover {
+  padding-left: calc(var(--layout-primary-margin-left) * 2);
+}
+
+/* Bleed Cover Left - End */
+/* Primary Margin Top Split - Start */
+.ci-bleed-enabled.cf-bleed-top-split,
+.cf-primary-margin-top-split {
+  padding-top: calc(var(--layout-primary-margin-top) * 2);
+}
+
+/* Primary Margin Top Split - End */
+/* Primary Margin Bottom Split - Start */
+.ci-bleed-enabled.cf-bleed-bottom-split,
+.cf-primary-margin-bottom-split {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) * 2);
+}
+
+/* Primary Margin Bottom Split - End */
+/* Primary Margin Right Split - Start */
+.ci-bleed-enabled.cf-bleed-right-split,
+.cf-primary-margin-right-split {
+  padding-right: calc(var(--layout-primary-margin-right) * 3);
+}
+
+/* Primary Margin Right Split - End */
+/* Primary Margin Left Split - Start */
+.ci-bleed-enabled.cf-bleed-left-split,
+.cf-primary-margin-left-split {
+  padding-left: calc(var(--layout-primary-margin-left) * 3);
+}
+
+/* Primary Margin Left Split - End */
+/* ========================================
+             FULL IMAGE LAYOUT
+             ======================================== */
+/* Full Image Top Split - Start */
+.cf-primary-margin-top-split-full-image {
+  padding-top: var(--layout-primary-margin-top);
+}
+
+/* Full Image Top Split - End */
+/* Full Image Bottom Split - Start */
+.cf-primary-margin-bottom-split-full-image {
+  padding-bottom: calc(var(--layout-primary-margin-bottom) * 1.63);
+}
+
+/* Full Image Bottom Split - End */
+/* Full Image Right Split - Start */
+.cf-primary-margin-right-split-full-image {
+  padding-right: var(--layout-primary-margin-right);
+}
+
+/* Full Image Right Split - End */
+/* Full Image Left Split - Start */
+.cf-primary-margin-left-split-full-image {
+  padding-left: var(--layout-primary-margin-left);
+}
+
+/* Full Image Left Split - End */
+/* Full Image Placeholder Title Gap - Start */
+#two-split-vertical-full-image,
+#two-vertical-flexible-cover,
+.ci-placeholder-title-group.cf-layout-top-bottom-placeholder-title-gap {
+  gap: var(--dt-spacing-72);
+}
+
+/* Full Image Placeholder Title Gap - End */
+/* Full Image Slide Container Z Index - Start */
+#two-split-vertical-full-image .slide-container,
+.slide-element {
+  z-index: unset;
+}
+
+/* Full Image Slide Container Z Index - End */
+/* Full Image Container Z Index - Start */
+#two-split-vertical-full-image .ci-containerA,
+#two-split-vertical-full-image .ci-containerB {
+  z-index: var(--dt-z-3);
+}
+
+/* Full Image Container Z Index - End */
+/* ========================================
+             HALF TITLE GRAPHIC VERTICAL
+             ======================================== */
+/* Two Half Title Graphic Vertical Background - Start */
+.cf-layout-container-b-two-half-title-graphic-vertical-top-bottom {
+  background-color: rgba(var(--th-slide-secondary), 0.1);
+}
+
+/* Two Half Title Graphic Vertical Background - End */
+/* ========================================
+             TEXT LINE REVEAL ANIMATION
+             ======================================== */
+/* Text Element Animation Overflow - Start */
+.widgetView .mood:not([notransition]) .cs-text-element,
+.widgetView .mood:not([notransition]) .ci-hor-alignment-center {
+  overflow: var(--dt-overflow-hidden);
+}
+
+/* Text Element Animation Overflow - End */
+/* Text Element Variant - Start */
+.ci-hor-alignment-center .cs-text-element {}
+
+/* Text Element Variant - End */
+/* Text Line Reveal Keyframes - Start */
+@keyframes cs-text-line-reveal {
+  from {
+    transform: translateX(-100%);
+    opacity: var(--dt-opacity-0);
+    background-size: 0% 100%;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: var(--dt-opacity-100);
+    background-size: 100% 100%;
+  }
+}
+
+/* Text Line Reveal Keyframes - End */
+/* Text Line Reveal Animation - Start */
+.widgetView .mood:not([notransition]) .cs-text-element {
+  animation: cs-text-line-reveal 1.4s cubic-bezier(0.25, 1, 0.5, 1) both;
+  will-change: transform, opacity, background-size;
+}
+
+/* Text Line Reveal Animation - End */
+/* ========================================
+             HALF TITLE GRAPHIC VERTICAL - ADDITIONAL
+             ======================================== */
+/* Half Title Graphic Vertical Justify Center - Start */
+.ci-two-half-title-graphic-vertical-top-bottom .cs-graphic-title-text-parent,
+.ci-three-half-title-graphic-vertical-top-bottom .cs-graphic-title-text-parent {
+  justify-content: var(--dt-justify-center);
+}
+
+/* Half Title Graphic Vertical Justify Center - End */
